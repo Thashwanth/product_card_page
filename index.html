@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit&family=Young+Serif&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit&family=Young+Serif&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon-32x32.png">
+    <title>Product Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        main {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: hsl(30, 38%, 92%);
+
+
+
+          font-family:'Times New Roman', Times, serif;
+
+
+        }
+
+        .product-section {
+
+            border-radius: 10px;
+            display: flex;
+        }
+
+        .product-section-image {
+
+            width: 300px;
+            border-bottom-left-radius: 10px;
+            border-top-left-radius: 10px;
+
+        }
+
+        .product-content {
+            width: 240px;
+            text-align: left;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background-color: hsl(0, 0%, 100%);
+            color: hsl(228, 12%, 48%);
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
+
+
+        }
+
+        .head-name {
+            color: hsl(212, 21%, 14%);
+        }
+
+
+        .rate {
+            width: 80%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .rate h1 {
+            color: hsl(158, 36%, 37%);
+        }
+
+        button {
+            width: 95%;
+            border-radius: 10px;
+            border: none;
+            padding: 15px;
+
+
+            color: white;
+            background-color: hsl(158, 36%, 37%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        button:hover {
+            cursor: pointer;
+            background-color: hsl(158, 42%, 18%);
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <section class="product-section">
+            <img class="product-section-image" src="image-product-desktop.jpg" alt="">
+            <div class="product-content">
+                <h4>P E R F U M E</h4>
+                <div class="head-name">
+
+                    <h1>Gabrielle <br>
+                        Essence Eau <br>Fe Parfum</h1>
+                </div>
+                <h4>A floral,solar and voluptuous <br> interpretation composed by <br>Olivier Poige,Perfumer-Creator
+                    <br>for the House of CHANEL.
+                </h4>
+
+                <div class="rate">
+                    <h1>$149.99</h1>
+                    <h4><s>$169.99</s></h4>
+                </div>
+                <button><img src="icon-cart.svg" alt="" width="20px" height="20px">
+                    <h4>Add to Cart</h4>
+                </button>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
